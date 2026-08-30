@@ -2,7 +2,9 @@
 
 Independent researcher with **Schraelbert Research**, based in Oslo, Norway.
 
-Research interests include computational applied mathematics, kinetic theory, nonequilibrium statistical mechanics, and scientific computing.
+My work spans computational applied mathematics, scientific computing, remote sensing, geospatial data processing, inverse problems, and computational physics. Current independent research focuses on kinetic theory, nonequilibrium statistical mechanics, and numerical methods.
+
+I also have extensive industrial R&D experience in satellite Earth observation, SAR/InSAR processing, environmental retrieval problems, and scientific data-processing pipelines.
 
 - Research site: https://schraelbert.github.io
 - GitHub: https://github.com/schraelbert
